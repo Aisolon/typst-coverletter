@@ -17,10 +17,10 @@
   ),
   recipient: (
     start-title: [Sehr geehrte Damen und Herren,],
-    cl-title: [Bewerbung als Machine Learning Engineer für Wetterdatenverabeitung],
-    date: [\6. Oktober 2026],
-    department: [],// [Department of Example],
-    institution: [WetterOnline],
+    cl-title: [Bewerbung als Wissenschaftlicher Mitarbeiter für den Ausbau der Klimainformationen für Bayern im Bayerischen Klimainformationssystem \ Kennziffer H/94/12],
+    date: [02 December 2026],
+    department: [Referat 94 -- Klimainformation],// [Department of Example],
+    institution: [Bayrisches Landesamt für Umwelt],
     address: none,// [London, UK],
     postcode: none,//[W1 S2],
   ),
@@ -35,19 +35,16 @@
 )
 
 #set par(justify: true, first-line-indent: 2em)
-#set text(weight: "regular", size: 12pt)
+#set text(weight: "regular", size: 11pt)
 
-\
-mit Freude bewerbe ich mich hiermit auf die Stelle als Machine Learning Engineer für die Wetterdatenverarbeitung. Ich habe meine Bachelor- und Masterabschlüsse beide in in der Hochenergie-Teilchenphysik abgeschlossen und dabei acht Jahre Erfahrung mit der Datenverarbeitung am größten Teilchenbeschleuniger der Welt am CERN gesammelt. 
+\ wetterbedingte Extremereignisse wie Starkregen, Hochwasser, Hitze und Dürren verändern bereits heute Umwelt und Lebensbedingungen in Bayern. Gut aufbereitete Klimadaten sind die Grundlage, um Risiken zu bewerten, Anpassungsmaßnahmen zu entwickeln und deren Wirkung zu überprüfen. Die Aufgabe, BayKIS mit neuen Klimaprojektionen auszubauen und dabei fachliche Inhalte, Werkzeuge und Darstellungen weiterzuentwickeln, verbindet genau zwei Felder, in denen ich Erfahrung habe und eine sinnvolle Zukunft sehe: wissenschaftliche Datenanalyse und ihre zugängliche Aufbereitung für unterschiedliche Zielgruppen. 
 
-\ Die Untersuchung der Zerfälle von Elementarteilchen erfordert, genauso wie die Arbeit mit Klimamodellen, gutes Verständnis der grundlegenden physikalischen Prozesse und die Analyse von komplexen, hochdimensionalen Datensätzen. Da Teilchendetektoren ähnlich wie Kameras funktionieren, habe ich auf diesem Weg viel Erfahrung mit verschiedensten Machine-Learning Techniken gesammelt, die auf Bilder oder bildähnliche Datensätze angewendet werden können. 
+\ Meinen Master in Physik habe ich im Sommersemester 2026 abgeschlossen. Meine Masterarbeit entstand im Rahmen meiner seit 2018 andauernden Arbeit für das LHCb-Experiment am CERN. Dort habe ich Algorithmen entwickelt, um Ereignisdaten effizient zu speichern, und eine Triggerlinie implementiert und analysiert, die für mehrere seltene Zerfälle Daten selektiert und aufbereitet. Diese Arbeit deckt mehrere Anforderungen der ausgeschriebenen Stelle in übertragbarer Form ab: den Umgang mit sehr großen, verteilten Datensätzen, die Entwicklung von Datengrundlagen inklusive Speicher- und Archivierungsmanagement sowie die Analyse und Auswertung wissenschaftlicher Daten mit dem Ziel, daraus verlässliche, weiterverwendbare Informationen zu machen.
 
-\ An Teilchenbeschleunigern entstehen massive Mengen an Daten in extrem kurzer Zeit. Durch meine Arbeit am Triggersystem des LHCb-Detektors habe ich Erfahrung mit der Echtzeitauswertung sehr großer Datensätze gesammelt, und hoffe diese auf Wetterdatensätze übertragen zu können.
+\ Ich arbeite seit neun Jahren mit Python, unter anderem mit pandas, numpy und matplotlib, und habe acht Jahre Erfahrung in Linux-Umgebungen auf wissenschaftlichen Rechensystemen. Obwohl mein Schwerpunkt bisher nicht in GeoWebInfrastrukturen lag, ist mir der Aufbau funktionsfähiger Informationsinfrastrukturen gut vertraut. Der Umgang mit CMS-Systemen wie DRUPAL wäre für mich ein neues Feld, das ich mir als Physiker mit starker Eigeninitiative in kurzer Zeit erschließen kann. Genauso bereit bin ich, mich in Klimaprojektionen und die Bewertung von Klimafolgen einzuarbeiten und diese Kenntnisse gezielt auszubauen. 
 
-\ Da in der Teilchenphysik alle Softwarelösungen speziell für den Anwendungsfall geschrieben werden, habe ich über die Jahre viel Erfahrung sowohl mit Scripting als auch mit der Entwicklung von integrierten Softwarelösungen gesammelt, die von vielen Wissenschaftlern benutzt werden können. Dabei habe ich sowohl in Python als auch in C++ entwickelt und kann diese Skills direkt übertragen. 
+\ Dass ich mich intensiver mit Klimawandel und Klimaanpassung beschäftige, zeigt ein weiteres Projekt: Im November 2024 habe ich am deutsch-französischen Barcamp „Climat-Cité“ in Montpellier teilgenommen, das sich den Herausforderungen des Klimawandels in Städten widmete und Lösungsansätze zwischen Heidelberg und Montpellier austauschte. Diese Erfahrung hat mir gezeigt, wie wichtig verständlich aufbereitete Klimainformationen für kommunale Entscheidungen sind, und mein Interesse an einer Tätigkeit in diesem Bereich bestätigt.
 
-\ Außerdem habe ich über die Jahre viel Erfahrung mit der Entwicklung in selbstgebauten und zusammengehackten Software Environments verbracht und dabei viel über das Arbeiten in Linux und mit vielen verschidenen Machine Learning Frameworks gelernt.
+\ Aus meiner Tätigkeit als Werkstudent bei der Optimum datamanagement solutions GmbH bringe ich darüber hinaus Erfahrung im Projektmanagement staatlich geförderter Forschungsprojekte mit. Ich habe Aufgaben delegiert, Termine koordiniert und mein Unternehmen in Projektkonsortien vertreten. Diese Fähigkeiten helfen mir, die konzeptionelle Weiterentwicklung von BayKIS über Fachbereiche hinweg zu begleiten, Anforderung von verschiedenen Seiten zusammenzuführen und Ergebnisse verlässlich in den Pilotbetrieb zu überführen. 
 
-\ Nachdem ich mich nun lange Zeit mit Grundlagenphysik beschäftigt habe, ist es nun für mich an der Zeit, meine Fähigkeiten in einem Gebiet einzusetzen, das aktiv zum gesellschaftlichen Zusammenleben beiträgt, und die Mitarbeit an Wettermodellen erfüllt diese Voraussetzungen meiner Meinung nach perfekt. 
-
-\ Ich freue mich auf Ihre Rückmeldung!
+\ Gerne überzeuge ich Sie in einem persönlichen Gespräch davon, dass ich die Weiterentwicklung von BayKIS fachlich und technisch engagiert mitgestalten kann. Für Rückfragen stehe ich Ihnen jederzeit gerne zur Verfügung.
